@@ -26945,6 +26945,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21100449472",
       "year": 2026
+    },
+    {
+      "date": "2026-11-24",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21114251681",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-25",
+      "hour": 8,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21120108053",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46505,6 +46523,24 @@
           "distance": 6995.0,
           "elevation_gain": 36.0,
           "moving_time": 2036.0
+        },
+        "2026-11-24": {
+          "activity_ids": [
+            "21114251681"
+          ],
+          "count": 1,
+          "distance": 6446.5,
+          "elevation_gain": 27.0,
+          "moving_time": 2090.0
+        },
+        "2026-11-25": {
+          "activity_ids": [
+            "21120108053"
+          ],
+          "count": 1,
+          "distance": 4653.0,
+          "elevation_gain": 20.0,
+          "moving_time": 1663.0
         }
       },
       "TrailRun": {
@@ -46929,7 +46965,7 @@
       }
     }
   },
-  "generated_at": "2026-11-24T23:41:45.208006+00:00",
+  "generated_at": "2026-11-25T23:25:46.781849+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
