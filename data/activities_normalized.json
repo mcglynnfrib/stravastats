@@ -38946,5 +38946,31 @@
     "start_date_local": "2026-11-25T08:42:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-26",
+    "distance": 4954.2,
+    "elevation_gain": 21.0,
+    "id": "21132033423",
+    "moving_time": 1142.0,
+    "name": "Final Lansing turkey trot",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-26T08:58:01Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-26",
+    "distance": 2387.4,
+    "elevation_gain": 9.0,
+    "id": "21132033430",
+    "moving_time": 827.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-26T08:40:17Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

@@ -26963,6 +26963,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21120108053",
       "year": 2026
+    },
+    {
+      "date": "2026-11-26",
+      "hour": 8,
+      "name": "Final Lansing turkey trot",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21132033423",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-26",
+      "hour": 8,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21132033430",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46541,6 +46559,16 @@
           "distance": 4653.0,
           "elevation_gain": 20.0,
           "moving_time": 1663.0
+        },
+        "2026-11-26": {
+          "activity_ids": [
+            "21132033423",
+            "21132033430"
+          ],
+          "count": 2,
+          "distance": 7341.6,
+          "elevation_gain": 30.0,
+          "moving_time": 1969.0
         }
       },
       "TrailRun": {
@@ -46965,7 +46993,7 @@
       }
     }
   },
-  "generated_at": "2026-11-25T23:25:46.781849+00:00",
+  "generated_at": "2026-11-26T23:25:09.623216+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
