@@ -38949,7 +38949,7 @@
   },
   {
     "date": "2026-11-26",
-    "distance": 4954.2,
+    "distance": 4977.1,
     "elevation_gain": 21.0,
     "id": "21132033423",
     "moving_time": 1142.0,
@@ -38971,6 +38971,19 @@
     "raw_type": "Run",
     "start_date_local": "2026-11-26T08:40:17Z",
     "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21145966971",
+    "moving_time": 4161.0,
+    "name": "Bouldering",
+    "raw_activity_type": "RockClimbing",
+    "raw_type": "RockClimbing",
+    "start_date_local": "2026-11-27T12:52:55Z",
+    "type": "RockClimbing",
     "year": 2026
   }
 ]
