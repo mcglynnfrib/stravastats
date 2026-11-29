@@ -26990,6 +26990,15 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21145966971",
       "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 14,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21158153170",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46587,6 +46596,15 @@
           "distance": 7364.5,
           "elevation_gain": 30.0,
           "moving_time": 1969.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21158153170"
+          ],
+          "count": 1,
+          "distance": 8773.2,
+          "elevation_gain": 52.0,
+          "moving_time": 2996.0
         }
       },
       "TrailRun": {
@@ -47011,7 +47029,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T15:03:20.586785+00:00",
+  "generated_at": "2026-11-29T15:03:15.138326+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",

@@ -38985,5 +38985,18 @@
     "start_date_local": "2026-11-27T12:52:55Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 8773.2,
+    "elevation_gain": 52.0,
+    "id": "21158153170",
+    "moving_time": 2996.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T14:27:47Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
