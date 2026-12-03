@@ -39024,5 +39024,44 @@
     "start_date_local": "2026-11-30T17:56:52Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 8073.5,
+    "elevation_gain": 37.0,
+    "id": "21196154939",
+    "moving_time": 2717.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T18:20:19Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 8724.5,
+    "elevation_gain": 33.0,
+    "id": "21207792554",
+    "moving_time": 2800.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T16:49:41Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 10786.0,
+    "elevation_gain": 46.0,
+    "id": "21215929986",
+    "moving_time": 3160.0,
+    "name": "Threshold intervals",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-03T10:25:40Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

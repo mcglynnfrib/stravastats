@@ -27017,6 +27017,33 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21183151858",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 18,
+      "name": "Evening Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21196154939",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 16,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21207792554",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 10,
+      "name": "Threshold intervals",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21215929986",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46641,6 +46668,33 @@
           "distance": 14022.7,
           "elevation_gain": 53.0,
           "moving_time": 5001.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21196154939"
+          ],
+          "count": 1,
+          "distance": 8073.5,
+          "elevation_gain": 37.0,
+          "moving_time": 2717.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21207792554"
+          ],
+          "count": 1,
+          "distance": 8724.5,
+          "elevation_gain": 33.0,
+          "moving_time": 2800.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21215929986"
+          ],
+          "count": 1,
+          "distance": 10786.0,
+          "elevation_gain": 46.0,
+          "moving_time": 3160.0
         }
       },
       "TrailRun": {
@@ -47065,7 +47119,7 @@
       }
     }
   },
-  "generated_at": "2026-12-01T15:04:56.731182+00:00",
+  "generated_at": "2026-12-03T16:58:17.443845+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
