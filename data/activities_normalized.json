@@ -39076,5 +39076,31 @@
     "start_date_local": "2026-12-04T09:37:36Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 22465.8,
+    "elevation_gain": 297.0,
+    "id": "21241188132",
+    "moving_time": 8581.0,
+    "name": "Tahquamenon falls loop",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-05T10:59:54Z",
+    "type": "TrailRun",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 2227.4,
+    "elevation_gain": 9.0,
+    "id": "21241778287",
+    "moving_time": 1548.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-05T14:17:17Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

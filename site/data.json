@@ -27053,6 +27053,24 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21227026092",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 10,
+      "name": "Tahquamenon falls loop",
+      "subtype": "TrailRun",
+      "type": "TrailRun",
+      "url": "https://www.strava.com/activities/21241188132",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 14,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21241778287",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46796,6 +46814,15 @@
           "distance": 9021.2,
           "elevation_gain": 92.0,
           "moving_time": 3140.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21241188132"
+          ],
+          "count": 1,
+          "distance": 22465.8,
+          "elevation_gain": 297.0,
+          "moving_time": 8581.0
         }
       },
       "Walk": {
@@ -46843,6 +46870,15 @@
           "distance": 1146.5,
           "elevation_gain": 22.0,
           "moving_time": 955.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21241778287"
+          ],
+          "count": 1,
+          "distance": 2227.4,
+          "elevation_gain": 9.0,
+          "moving_time": 1548.0
         }
       },
       "WeightTraining": {
@@ -47137,7 +47173,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:15:36.953826+00:00",
+  "generated_at": "2026-12-05T22:05:42.387903+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
