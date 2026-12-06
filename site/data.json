@@ -27071,6 +27071,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21241778287",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 16,
+      "name": "Afternoon Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21255055667",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46731,6 +46740,15 @@
           "distance": 10786.0,
           "elevation_gain": 46.0,
           "moving_time": 3160.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21255055667"
+          ],
+          "count": 1,
+          "distance": 5037.7,
+          "elevation_gain": 29.0,
+          "moving_time": 1725.0
         }
       },
       "TrailRun": {
@@ -47173,7 +47191,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:05:42.387903+00:00",
+  "generated_at": "2026-12-06T22:11:06.956046+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
