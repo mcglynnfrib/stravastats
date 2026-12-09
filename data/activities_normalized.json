@@ -39128,5 +39128,18 @@
     "start_date_local": "2026-12-07T17:15:33Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 9740.9,
+    "elevation_gain": 35.0,
+    "id": "21280185672",
+    "moving_time": 3285.0,
+    "name": "Evening Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-08T18:20:40Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
