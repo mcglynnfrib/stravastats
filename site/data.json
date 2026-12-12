@@ -27116,6 +27116,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21301600566",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 18,
+      "name": "Bouldering",
+      "subtype": "RockClimbing",
+      "type": "RockClimbing",
+      "url": "https://www.strava.com/activities/21314080512",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -44642,6 +44651,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 5489.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21314080512"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2970.0
         }
       },
       "Run": {
@@ -47263,7 +47281,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:23:27.119393+00:00",
+  "generated_at": "2026-12-12T07:19:59.342996+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
