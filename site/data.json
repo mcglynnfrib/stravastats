@@ -27152,6 +27152,15 @@
       "type": "RockClimbing",
       "url": "https://www.strava.com/activities/21348516080",
       "year": 2026
+    },
+    {
+      "date": "2026-12-15",
+      "hour": 7,
+      "name": "A snowy sendoff",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21353844805",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -46893,6 +46902,15 @@
           "distance": 7861.2,
           "elevation_gain": 48.0,
           "moving_time": 2561.0
+        },
+        "2026-12-15": {
+          "activity_ids": [
+            "21353844805"
+          ],
+          "count": 1,
+          "distance": 4946.6,
+          "elevation_gain": 17.0,
+          "moving_time": 1721.0
         }
       },
       "TrailRun": {
@@ -47335,7 +47353,7 @@
       }
     }
   },
-  "generated_at": "2026-12-15T11:46:29.943610+00:00",
+  "generated_at": "2026-12-16T07:15:00.066867+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",

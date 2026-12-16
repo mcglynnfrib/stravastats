@@ -39219,5 +39219,18 @@
     "start_date_local": "2026-12-14T18:21:21Z",
     "type": "RockClimbing",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 4946.6,
+    "elevation_gain": 17.0,
+    "id": "21353844805",
+    "moving_time": 1721.0,
+    "name": "A snowy sendoff",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T07:42:07Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
