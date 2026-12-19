@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:23:05.157758+00:00",
+  "generated_at": "2026-12-19T18:58:39.580254+00:00",
   "years": {
     "2020": {
       "Ride": {
@@ -19748,6 +19748,26 @@
           "distance": 4946.6,
           "elevation_gain": 17.0,
           "moving_time": 1721.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21392666435"
+          ],
+          "count": 1,
+          "distance": 6581.2,
+          "elevation_gain": 43.0,
+          "moving_time": 2133.0
+        }
+      },
+      "Swim": {
+        "2026-12-19": {
+          "activity_ids": [
+            "21394564936"
+          ],
+          "count": 1,
+          "distance": 113.6,
+          "elevation_gain": 0.0,
+          "moving_time": 313.0
         }
       },
       "TrailRun": {

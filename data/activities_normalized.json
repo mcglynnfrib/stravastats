@@ -39232,5 +39232,31 @@
     "start_date_local": "2026-12-15T07:42:07Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 6581.2,
+    "elevation_gain": 43.0,
+    "id": "21392666435",
+    "moving_time": 2133.0,
+    "name": "We're so back",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T09:20:43Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 113.6,
+    "elevation_gain": 0.0,
+    "id": "21394564936",
+    "moving_time": 313.0,
+    "name": "Afternoon Swim",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-19T15:55:35Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
