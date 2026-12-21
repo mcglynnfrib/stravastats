@@ -39284,5 +39284,31 @@
     "start_date_local": "2026-12-20T15:49:56Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 24904.6,
+    "elevation_gain": 485.0,
+    "id": "21415464937",
+    "moving_time": 5603.0,
+    "name": "Tathra MTB trails",
+    "raw_activity_type": "Ride",
+    "raw_type": "GravelRide",
+    "start_date_local": "2026-12-21T09:07:41Z",
+    "type": "GravelRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 7516.4,
+    "elevation_gain": 197.0,
+    "id": "21424441454",
+    "moving_time": 2998.0,
+    "name": "Morning Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-22T06:45:17Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

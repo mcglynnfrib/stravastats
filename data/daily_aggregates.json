@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T18:58:48.281142+00:00",
+  "generated_at": "2026-12-21T22:18:31.212999+00:00",
   "years": {
     "2020": {
       "Ride": {
@@ -17030,6 +17030,17 @@
           "moving_time": 13110.0
         }
       },
+      "GravelRide": {
+        "2026-12-21": {
+          "activity_ids": [
+            "21415464937"
+          ],
+          "count": 1,
+          "distance": 24904.6,
+          "elevation_gain": 485.0,
+          "moving_time": 5603.0
+        }
+      },
       "Hike": {
         "2026-08-08": {
           "activity_ids": [
@@ -19757,6 +19768,15 @@
           "distance": 6581.2,
           "elevation_gain": 43.0,
           "moving_time": 2133.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21424441454"
+          ],
+          "count": 1,
+          "distance": 7516.4,
+          "elevation_gain": 197.0,
+          "moving_time": 2998.0
         }
       },
       "Swim": {
