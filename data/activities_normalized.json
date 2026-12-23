@@ -39310,5 +39310,18 @@
     "start_date_local": "2026-12-22T06:45:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 8075.6,
+    "elevation_gain": 149.0,
+    "id": "21440549354",
+    "moving_time": 2698.0,
+    "name": "The boys are arguing",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T19:19:19Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
