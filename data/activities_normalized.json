@@ -39323,5 +39323,18 @@
     "start_date_local": "2026-12-23T19:19:19Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 6946.9,
+    "elevation_gain": 80.0,
+    "id": "21451788910",
+    "moving_time": 2219.0,
+    "name": "Quality sunset",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T19:55:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
