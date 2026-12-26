@@ -39349,5 +39349,18 @@
     "start_date_local": "2026-12-25T07:33:52Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 15038.6,
+    "elevation_gain": 165.0,
+    "id": "21469459962",
+    "moving_time": 4938.0,
+    "name": "Some rain but not enough rain",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-26T17:12:18Z",
+    "type": "Run",
+    "year": 2026
   }
 ]

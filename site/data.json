@@ -27242,6 +27242,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21458537365",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "name": "Some rain but not enough rain",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21469459962",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -47048,6 +47057,15 @@
           "distance": 4715.1,
           "elevation_gain": 82.0,
           "moving_time": 1597.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21469459962"
+          ],
+          "count": 1,
+          "distance": 15038.6,
+          "elevation_gain": 165.0,
+          "moving_time": 4938.0
         }
       },
       "Swim": {
@@ -47519,7 +47537,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:20:37.053644+00:00",
+  "generated_at": "2026-12-26T19:14:16.278140+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
