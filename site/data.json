@@ -27251,6 +27251,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21469459962",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 8,
+      "name": "Morning Run",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21478553206",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -47066,6 +47075,15 @@
           "distance": 15038.6,
           "elevation_gain": 165.0,
           "moving_time": 4938.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21478553206"
+          ],
+          "count": 1,
+          "distance": 7935.6,
+          "elevation_gain": 94.0,
+          "moving_time": 2621.0
         }
       },
       "Swim": {
@@ -47537,7 +47555,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:14:16.278140+00:00",
+  "generated_at": "2026-12-27T19:19:51.743663+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
