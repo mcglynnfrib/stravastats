@@ -39375,5 +39375,18 @@
     "start_date_local": "2026-12-27T08:26:28Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 8459.9,
+    "elevation_gain": 58.0,
+    "id": "21501511672",
+    "moving_time": 2601.0,
+    "name": "Humid Sydney morning",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T06:43:04Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
