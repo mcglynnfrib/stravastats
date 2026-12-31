@@ -39401,5 +39401,18 @@
     "start_date_local": "2026-12-30T19:55:44Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 4787.8,
+    "elevation_gain": 53.0,
+    "id": "21533784417",
+    "moving_time": 1481.0,
+    "name": "Counting down to the fireworks",
+    "raw_activity_type": "Run",
+    "raw_type": "TrailRun",
+    "start_date_local": "2026-12-31T23:17:07Z",
+    "type": "TrailRun",
+    "year": 2026
   }
 ]
