@@ -47609,7 +47609,7 @@
       }
     }
   },
-  "generated_at": "2026-12-31T21:08:44.530011+00:00",
+  "generated_at": "2027-01-01T21:31:23.902536+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/56403959",
   "repo": "mcglynnfrib/stravastats",
@@ -47716,6 +47716,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }
